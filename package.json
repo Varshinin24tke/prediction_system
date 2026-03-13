@@ -1,0 +1,17 @@
+{
+  "name": "pcos_prediction",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "frontend": "cd pcos-insight-hub && npm run dev",
+    "backend": "cd backend && python app.py",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "cd pcos-insight-hub && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
